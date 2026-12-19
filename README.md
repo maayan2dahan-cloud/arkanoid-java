@@ -14,3 +14,22 @@ A 2D brick-breaker game written in Java from scratch, built with object-oriented
 - **Collision detection** – line–rectangle intersection to find the closest collision point and compute the ball's new velocity
 
 ## Project Structure
+```
+src/
+├── collision/   # Collidable interface, collision info, game environment
+├── game/        # Game setup and main loop
+├── geometry/    # Point, Line, Rectangle, Velocity
+├── listeners/   # Hit listeners, counters, score tracking
+└── sprites/     # Ball, Block, Paddle and other game objects
+```
+
+## How to Run
+Requires Java and the `biuoop` GUI library.
+
+```bash
+javac -cp biuoop-1.4.jar -d bin $(find src -name "*.java")
+java -cp biuoop-1.4.jar:bin Ass5Game
+```
+
+## Controls
+- ← / → – move the paddle
