@@ -2,6 +2,8 @@
 
 A 2D brick-breaker game written in Java from scratch, built with object-oriented design principles.
 
+![Gameplay](screenshot.png)
+
 ## Features
 - Ball physics with velocity and collision detection against blocks, walls and the paddle
 - Blocks are removed when hit, and the score updates in real time
